@@ -1,0 +1,966 @@
+[
+  {
+    "uuid": "005dcdf2-3aae-40f3-aa60-ba160c04fc93",
+    "title": "005dcdf2",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "0209296f-2a3c-4f5f-83b4-4a04c31d8179",
+    "title": "Task checklist for investigating and fixing duplicate input image display on module page, including viewing the issue, examining data structures, and implementing a fix.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task checklist for investigating and fixing duplicate input image display on module page, including viewing the issue, examining data structures, and implementing a fix.",
+      "updatedAt": "2026-01-12T08:14:03.711439400Z"
+    }
+  },
+  {
+    "uuid": "0254f963-6c32-44b2-b49d-a73ebcedbeba",
+    "title": "0254f963",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "03590743-61b7-45e3-9f29-880f1c89fb83",
+    "title": "Updated task list to show progress.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Updated task list to show progress.",
+      "updatedAt": "2026-01-22T00:44:39.786274600Z",
+      "version": "1"
+    }
+  },
+  {
+    "uuid": "11d2e1d4-8707-42a6-bb78-1408f6854c3c",
+    "title": "11d2e1d4",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✗",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "187f80a7-2e26-41dc-b539-c908da361113",
+    "title": "187f80a7",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "1ffac56f-af56-4456-bddd-16104007ab27",
+    "title": "1ffac56f",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "21cc0a0f-1953-40f2-8441-b7d8507bf029",
+    "title": "Mark all tasks as complete.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Mark all tasks as complete.",
+      "updatedAt": "2026-01-15T09:07:04.433218300Z",
+      "version": "4"
+    }
+  },
+  {
+    "uuid": "28f9f48e-cb78-4bba-83c3-614b8c0b534b",
+    "title": "28f9f48e",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "2adea362-1ecf-4536-8be9-5f1aa6e632c3",
+    "title": "2adea362",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "316b708a-7802-421f-8406-63459a791881",
+    "title": "Task checklist for implementing v3.0 sheet generation system. Covers creating data models, helper classes, UI updates, and view creation modifications. Organized into 5 phases: core models, layout system, window integration, view updates, and testing.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task checklist for implementing v3.0 sheet generation system. Covers creating data models, helper classes, UI updates, and view creation modifications. Organized into 5 phases: core models, layout system, window integration, view updates, and testing.",
+      "updatedAt": "2026-01-16T02:14:44.343316100Z",
+      "version": "8"
+    }
+  },
+  {
+    "uuid": "31e020b3-7b00-4691-946b-3303c51e77c0",
+    "title": "Tasks for creating a simple login system with frontend and backend.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✓"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Tasks for creating a simple login system with frontend and backend.",
+      "updatedAt": "2026-01-21T09:17:28.646096300Z"
+    }
+  },
+  {
+    "uuid": "3f2ed39f-1c2e-4e5a-a20e-5fd8f75bd99b",
+    "title": "3f2ed39f",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "4186258a-ce0d-404d-938a-38313553b51d",
+    "title": "4186258a",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "419a22c6-e229-4426-b1a8-3ad5dbf74bdd",
+    "title": "419a22c6",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "41d33ff0-c0b3-4555-9cb4-c0e7b5ddb5d2",
+    "title": "41d33ff0",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "47b15809-c10e-4f42-864b-a60e20240ee8",
+    "title": "Phase 4 对话逻辑实现的任务分解清单，包括后端 API、前端 Hook、服务层、组件集成和测试验证五个阶段",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✓"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Phase 4 对话逻辑实现的任务分解清单，包括后端 API、前端 Hook、服务层、组件集成和测试验证五个阶段",
+      "updatedAt": "2026-01-29T07:56:44.069584400Z"
+    }
+  },
+  {
+    "uuid": "48396fd6-9ef5-4988-a4d3-717f0a22ebd6",
+    "title": "48396fd6",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "4c34bf50-51c6-449c-859f-3d99caa6791e",
+    "title": "Updated implementation plan for v8.0 fixes with complete P4 details for flip dialog disabling in InsulationBrickConfigWindow.xaml.cs",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+      "summary": "Updated implementation plan for v8.0 fixes with complete P4 details for flip dialog disabling in InsulationBrickConfigWindow.xaml.cs",
+      "updatedAt": "2026-01-20T02:46:14.028348200Z",
+      "version": "2"
+    }
+  },
+  {
+    "uuid": "4c7df120-e196-4333-a1e7-ec1e1c12e3d5",
+    "title": "Fix syntax error in git-ssh-setup.ps1 by rewriting the conditional block.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+      "summary": "Fix syntax error in git-ssh-setup.ps1 by rewriting the conditional block.",
+      "updatedAt": "2026-01-13T00:40:23.066738300Z"
+    }
+  },
+  {
+    "uuid": "4d8a2d45-8310-4485-91cc-52bb59bc00c1",
+    "title": "4d8a2d45",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "4e6a5381-2b67-432e-86fd-10bb4b8920a1",
+    "title": "4e6a5381",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "4fd5a999-660c-4c68-8abf-36db6e8bee86",
+    "title": "Detailed implementation plan for Phase 1 of A/B testing infrastructure. Covers frontend service creation (abTestService.ts), configuration files (abtest.json), new placeholder page (HomePageV2.tsx), route splitting logic in App.tsx, optional backend API support, verification plan with 3-cycle browser testing constraint, rollback strategies, file checklist, implementation sequence, risk analysis, and preparation for Phase 2.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✓"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+      "summary": "Detailed implementation plan for Phase 1 of A/B testing infrastructure. Covers frontend service creation (abTestService.ts), configuration files (abtest.json), new placeholder page (HomePageV2.tsx), route splitting logic in App.tsx, optional backend API support, verification plan with 3-cycle browser testing constraint, rollback strategies, file checklist, implementation sequence, risk analysis, and preparation for Phase 2.",
+      "updatedAt": "2026-01-29T06:20:00.410575900Z"
+    }
+  },
+  {
+    "uuid": "51b91d07-b6e6-45a1-95dc-cbfbf06c8166",
+    "title": "51b91d07",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "5a0cfd80-fe94-440a-9287-69090ae4e1b7",
+    "title": "5a0cfd80",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "5d679d4b-edf1-4879-b546-3b8929c49dd6",
+    "title": "5d679d4b",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "5de93522-2b84-4d2f-b023-ae77ab85d24a",
+    "title": "5de93522",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "6d83b832-fc49-43b3-9773-9e418b2b7f97",
+    "title": "6d83b832",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "6e484361-db11-43ae-962d-31604c225ba4",
+    "title": "6e484361",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "6fb267e7-8cf3-4697-91fd-8b63ac5fd73b",
+    "title": "6fb267e7",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "73a09f78-c71c-4601-8d0f-07f4ecc2093d",
+    "title": "Marked frontend cache fix and verification as in progress/done.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Marked frontend cache fix and verification as in progress/done.",
+      "updatedAt": "2026-01-12T07:53:21.339218700Z",
+      "version": "6"
+    }
+  },
+  {
+    "uuid": "73c17355-b94d-4ac8-99d0-ee31de0070d7",
+    "title": "73c17355",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "77e703e4-8266-4e39-a161-a0aade45934b",
+    "title": "Task list for creating a blog translation skill and rule.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task list for creating a blog translation skill and rule.",
+      "updatedAt": "2026-01-22T06:37:12.796231600Z"
+    }
+  },
+  {
+    "uuid": "7a4ff3bb-e37b-4aaa-b309-3b042dc77494",
+    "title": "Task list for resolving the git error reported by the user.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task list for resolving the git error reported by the user.",
+      "updatedAt": "2026-01-29T02:20:24.203356400Z"
+    }
+  },
+  {
+    "uuid": "83289501-d1a3-452a-93b7-ecf8a0a304c5",
+    "title": "Complete task checklist for insulation brick system enhancements through v1.6, including the critical Z coordinate fix.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Complete task checklist for insulation brick system enhancements through v1.6, including the critical Z coordinate fix.",
+      "updatedAt": "2026-01-15T07:18:53.418259200Z",
+      "version": "10"
+    }
+  },
+  {
+    "uuid": "9185fc8f-9154-486d-8d03-ce802305afa8",
+    "title": "9185fc8f",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "9389966e-f0fb-4462-b99a-4938505263a0",
+    "title": "9389966e",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "9476b745-3aca-4d85-8a80-34efd354a566",
+    "title": "Mark API update as done.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Mark API update as done.",
+      "updatedAt": "2026-01-13T09:15:05.994920400Z",
+      "version": "8"
+    }
+  },
+  {
+    "uuid": "961a8ee3-97ce-4d02-993d-1b81cf36c6a5",
+    "title": "Tasks for implementing the Login System including Frontend and Backend steps.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Tasks for implementing the Login System including Frontend and Backend steps.",
+      "updatedAt": "2026-01-22T01:40:38.963555500Z",
+      "version": "4"
+    }
+  },
+  {
+    "uuid": "969e6b8b-9136-46a4-a628-7ab446cdccad",
+    "title": "Initial task list for creating a login page with frontend and backend integration.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Initial task list for creating a login page with frontend and backend integration.",
+      "updatedAt": "2026-01-22T01:32:23.537003300Z"
+    }
+  },
+  {
+    "uuid": "97f6cb03-fa68-4538-85ae-e0e85fb89911",
+    "title": "97f6cb03",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "a01ad6d2-67d1-4efa-b86e-00a5968fb22d",
+    "title": "Task progress for Plan v1.2 UI enhancement. AccordionGroup component created and integrated into ModuleRunner with theme colors.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task progress for Plan v1.2 UI enhancement. AccordionGroup component created and integrated into ModuleRunner with theme colors.",
+      "updatedAt": "2026-01-14T03:35:53.331525300Z",
+      "version": "7"
+    }
+  },
+  {
+    "uuid": "a2b1710c-6f55-4ad6-a0f6-457a6cb8b814",
+    "title": "a2b1710c",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "a438ad6c-e64b-4248-a6ae-792a7cf86288",
+    "title": "Updated task list to include documentation of image upload protocol",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Updated task list to include documentation of image upload protocol",
+      "updatedAt": "2026-01-27T09:03:47.822431400Z",
+      "version": "8"
+    }
+  },
+  {
+    "uuid": "a675d2f6-40b4-4348-9079-a1ae8110c786",
+    "title": "a675d2f6",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "aa2b8786-cd4f-43f2-b99f-25184db3a68c",
+    "title": "Task breakdown for implementing real ComfyUI API integration, including client creation, executor modification, and verification.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task breakdown for implementing real ComfyUI API integration, including client creation, executor modification, and verification.",
+      "updatedAt": "2026-01-13T08:39:36.772515800Z"
+    }
+  },
+  {
+    "uuid": "ab0fa3fe-ae7a-49f5-bd67-8701b981aa1c",
+    "title": "Task list for implementing the login system backend. Completed.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task list for implementing the login system backend. Completed.",
+      "updatedAt": "2026-01-22T00:46:37.027948400Z",
+      "version": "4"
+    }
+  },
+  {
+    "uuid": "ab819980-7996-4d8c-8f03-b00984259abe",
+    "title": "ab819980",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "b15c9f46-f883-4aef-9ca6-46276d034066",
+    "title": "b15c9f46",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "b603fe93-9af4-44c0-a2e7-dbd827b7851a",
+    "title": "b603fe93",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "b612cf3f-bb88-4a2e-8441-35b61bc0b3e2",
+    "title": "b612cf3f",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "b77eceb3-6357-4a1e-839b-e85b571f0f59",
+    "title": "Task tracker for ModuleRunner UI enhancements. All features implemented: ImageGallery, progress display, DeepSeek translation, and new two-column UI layout.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task tracker for ModuleRunner UI enhancements. All features implemented: ImageGallery, progress display, DeepSeek translation, and new two-column UI layout.",
+      "updatedAt": "2026-01-14T06:59:41.724171600Z",
+      "version": "2"
+    }
+  },
+  {
+    "uuid": "b7b0df77-5466-477a-ae1b-9ddb089cac4a",
+    "title": "b7b0df77",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "bce6387d-422a-47b3-a988-760b9e2aa22c",
+    "title": "多视图布局系统实施任务清单，包括数据模型、布局管理器重构、窗口剖面创建器、集成和验证六个阶段",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "多视图布局系统实施任务清单，包括数据模型、布局管理器重构、窗口剖面创建器、集成和验证六个阶段",
+      "updatedAt": "2026-01-16T07:35:37.990141800Z",
+      "version": "2"
+    }
+  },
+  {
+    "uuid": "c2b4e74c-8dd2-4497-8865-ee31da5ddb3a",
+    "title": "c2b4e74c",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "c2f7485c-a749-4e54-84a2-555b02f6a123",
+    "title": "Task checklist for investigating and fixing timezone display issues where conversation timestamps show 8 hours behind Beijing time due to UTC vs UTC+8 mismatch",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Task checklist for investigating and fixing timezone display issues where conversation timestamps show 8 hours behind Beijing time due to UTC vs UTC+8 mismatch",
+      "updatedAt": "2026-02-02T02:01:57.151711900Z"
+    }
+  },
+  {
+    "uuid": "c5affee2-629b-4d6b-918b-46c1fa4a3fd7",
+    "title": "Completed translation task.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Completed translation task.",
+      "updatedAt": "2026-01-29T04:02:46.562141800Z",
+      "version": "2"
+    }
+  },
+  {
+    "uuid": "c81255b3-eb65-4fb8-8677-2f3146c45f46",
+    "title": "Detailed debug analysis document for workflow parameter synchronization issue. Contains data flow tracing, file inventory, error hypotheses with verification methods, and core code snippets for debugging.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_OTHER",
+      "summary": "Detailed debug analysis document for workflow parameter synchronization issue. Contains data flow tracing, file inventory, error hypotheses with verification methods, and core code snippets for debugging.",
+      "updatedAt": "2026-01-13T01:30:05.241251200Z"
+    }
+  },
+  {
+    "uuid": "c9052aaf-c2ff-4002-8490-a353bf63098c",
+    "title": "Detailed task breakdown for implementing the V3 architecture, covering route separation, dynamic sidebar, API upgrades, and importing all 24 workflows as web modules.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Detailed task breakdown for implementing the V3 architecture, covering route separation, dynamic sidebar, API upgrades, and importing all 24 workflows as web modules.",
+      "updatedAt": "2026-01-12T06:26:05.617585100Z",
+      "version": "23"
+    }
+  },
+  {
+    "uuid": "d5627370-5f4e-4ec5-9e9a-85e18ef99aca",
+    "title": "Mark task as complete.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Mark task as complete.",
+      "updatedAt": "2026-02-02T07:12:06.652776500Z",
+      "version": "4"
+    }
+  },
+  {
+    "uuid": "d9f7053f-03f1-4989-8cd0-2ff6afad34ea",
+    "title": "d9f7053f",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "dcb55561-23be-4e1e-880c-4c3eda443164",
+    "title": "dcb55561",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "dde66e05-36ce-4cc2-89ad-302625495060",
+    "title": "dde66e05",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "e0e89ab3-95cb-43b5-91d6-f93cd6bf3aaf",
+    "title": "e0e89ab3",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "e83490c6-acc1-4f1d-9530-be055d07da3f",
+    "title": "Implementation plan to fix region selection mode view issues in the Revit insulation brick system. The root cause is that CreateSheetWithExistingView method ignores the region parameter when calculating crop box, always using full wall boundaries. The fix adds a condition to skip crop box reset in region selection mode.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+      "summary": "Implementation plan to fix region selection mode view issues in the Revit insulation brick system. The root cause is that CreateSheetWithExistingView method ignores the region parameter when calculating crop box, always using full wall boundaries. The fix adds a condition to skip crop box reset in region selection mode.",
+      "updatedAt": "2026-01-20T07:49:30.564972500Z"
+    }
+  },
+  {
+    "uuid": "e96ce484-3c09-44c0-ad63-59c252dd39b8",
+    "title": "e96ce484",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "ec9408e8-447c-449e-8ea5-466010928bd5",
+    "title": "ec9408e8",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "f3ac54e3-3aeb-4fa9-a68a-0f4b9a428399",
+    "title": "详细的 SeedVR2 无损高清放大模块编码实现方案，包含架构图、分阶段实现步骤、代码示例、测试计划和验收标准。涵盖后端 API、前端组件、数据库设计等所有技术环节。",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_WALKTHROUGH",
+      "summary": "详细的 SeedVR2 无损高清放大模块编码实现方案，包含架构图、分阶段实现步骤、代码示例、测试计划和验收标准。涵盖后端 API、前端组件、数据库设计等所有技术环节。",
+      "updatedAt": "2026-01-28T02:46:24.819521800Z"
+    }
+  },
+  {
+    "uuid": "f8243549-6097-4b55-aaa5-f09d936011d6",
+    "title": "SeedVR2 模块前端集成修改指南。包含两个关键修改点的详细说明：1) 动态选项加载逻辑 (支持 api_endpoint 属性)，2) 对比图片展示逻辑 (支持左右对比模式)。提供完整的 diff 预览、验证步骤和注意事项。",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✓"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_OTHER",
+      "summary": "SeedVR2 模块前端集成修改指南。包含两个关键修改点的详细说明：1) 动态选项加载逻辑 (支持 api_endpoint 属性)，2) 对比图片展示逻辑 (支持左右对比模式)。提供完整的 diff 预览、验证步骤和注意事项。",
+      "updatedAt": "2026-01-28T03:21:30.281054500Z"
+    }
+  },
+  {
+    "uuid": "f84c3e87-7287-42d5-8fa9-921dc6692502",
+    "title": "Plan to optimize language switcher button height to align with navigation icons, and reduce pagination container padding to 3px around page numbers.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_IMPLEMENTATION_PLAN",
+      "summary": "Plan to optimize language switcher button height to align with navigation icons, and reduce pagination container padding to 3px around page numbers.",
+      "updatedAt": "2026-01-08T02:15:51.414071500Z"
+    }
+  },
+  {
+    "uuid": "fb64ef65-5408-4c58-9d31-75d3e8613e13",
+    "title": "Updated task list to reflect v2.5 mirror flip implementation completion.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Updated task list to reflect v2.5 mirror flip implementation completion.",
+      "updatedAt": "2026-01-21T03:06:59.538341700Z",
+      "version": "9"
+    }
+  },
+  {
+    "uuid": "fc769bc4-bbbf-4bbb-8995-78d17cabe25d",
+    "title": "fc769bc4",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  },
+  {
+    "uuid": "fceb9ace-1171-4de9-bedc-3219719d0d92",
+    "title": "Implementation plan content successfully copied to comfyui_platform_design_v4.md. Ready for next steps.",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    },
+    "metadata": {
+      "artifactType": "ARTIFACT_TYPE_TASK",
+      "summary": "Implementation plan content successfully copied to comfyui_platform_design_v4.md. Ready for next steps.",
+      "updatedAt": "2026-01-12T07:31:14.074134Z",
+      "version": "20"
+    }
+  },
+  {
+    "uuid": "fee5ee51-5565-4749-b3b0-d6b012d7e60d",
+    "title": "fee5ee51",
+    "dataLocations": {
+      "conversations": "✓",
+      "brain": "✓",
+      "annotations": "✓",
+      "browser_recordings": "✗"
+    },
+    "metadata": null
+  }
+]

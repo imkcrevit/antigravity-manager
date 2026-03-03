@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Antigravity Manager Icon: Chat with stars (representing AI conversations) -->
+  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  <path d="M12 7l.5 1.5L14 9l-1.5.5L12 11l-.5-1.5L10 9l1.5-.5z"/>
+  <path d="M8 13l.3.8L9 14l-.7.2L8 15l-.3-.8L7 14l.7-.2z"/>
+  <path d="M16 13l.3.8.7.2-.7.2-.3.8-.3-.8-.7-.2.7-.2z"/>
+</svg>

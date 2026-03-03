@@ -1,0 +1,393 @@
+{
+  "name": "antigravity-conversation-manager",
+  "displayName": "Antigravity Conversation Manager",
+  "description": "Monitor and manage Antigravity AI conversation history with smart categorization",
+  "version": "1.0.0",
+  "publisher": "antigravity",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/antigravity/antigravity-manager"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "keywords": [
+    "antigravity",
+    "conversation",
+    "ai",
+    "monitor",
+    "cleanup"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "icon": "media/icons/logo.png",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "antigravity-manager-container",
+          "title": "Antigravity Manager",
+          "icon": "media/icons/sidebar.svg"
+        }
+      ]
+    },
+    "views": {
+      "antigravity-manager-container": [
+        {
+          "id": "antigravity.projectsExplorer",
+          "name": "Projects"
+        },
+        {
+          "id": "antigravity.conversationDetails",
+          "name": "Conversation Details"
+        },
+        {
+          "id": "antigravity.quickActions",
+          "name": "Quick Actions"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "antigravity.refreshConversations",
+        "title": "Refresh Conversations",
+        "icon": "$(refresh)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.deleteConversation",
+        "title": "Delete Conversation",
+        "icon": "$(trash)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.deleteAllDone",
+        "title": "Delete All Done Conversations",
+        "icon": "$(clear-all)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.deleteAllQuickTime",
+        "title": "Delete All QuickTime Conversations",
+        "icon": "$(close-all)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.openConversation",
+        "title": "Open Conversation Details",
+        "icon": "$(eye)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.openDashboard",
+        "title": "Open Dashboard",
+        "icon": "$(dashboard)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.cleanupStorage",
+        "title": "Cleanup Storage",
+        "icon": "$(database)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.bulkDelete",
+        "title": "Bulk Delete Selected",
+        "icon": "$(trash)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.openFilePath",
+        "title": "Show File Path",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.openFileInEditor",
+        "title": "Open File in Editor",
+        "icon": "$(file)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.showFileInfo",
+        "title": "Show File Info",
+        "icon": "$(info)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.renameConversation",
+        "title": "Rename Conversation",
+        "icon": "$(edit)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.moveConversationToProject",
+        "title": "Move to Project",
+        "icon": "$(move)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.createProject",
+        "title": "Create New Project",
+        "icon": "$(add)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.editProject",
+        "title": "Edit Project",
+        "icon": "$(edit)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.deleteProject",
+        "title": "Delete Project",
+        "icon": "$(trash)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.removeFromProject",
+        "title": "Remove from Project",
+        "icon": "$(close)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.refreshGeminiData",
+        "title": "Refresh Gemini Data",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.refreshConversationDetails",
+        "title": "Refresh Conversation Details",
+        "icon": "$(refresh)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.openConversationDetails",
+        "title": "Open Conversation Details",
+        "icon": "$(list-tree)",
+        "category": "Antigravity"
+      },
+      {
+        "command": "antigravity.diagnoseTitles",
+        "title": "Diagnose Conversation Titles",
+        "icon": "$(search)",
+        "category": "Antigravity"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "antigravity.createProject",
+          "when": "view == antigravity.projectsExplorer",
+          "group": "navigation@1"
+        },
+        {
+          "command": "antigravity.refreshConversations",
+          "when": "view == antigravity.projectsExplorer",
+          "group": "navigation@2"
+        },
+        {
+          "command": "antigravity.refreshConversationDetails",
+          "when": "view == antigravity.conversationDetails",
+          "group": "navigation@2"
+        },
+        {
+          "command": "antigravity.openDashboard",
+          "when": "view == antigravity.projectsExplorer",
+          "group": "navigation@3"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "antigravity.editProject",
+          "when": "view == antigravity.projectsExplorer && viewItem == project",
+          "group": "inline@1"
+        },
+        {
+          "command": "antigravity.deleteProject",
+          "when": "view == antigravity.projectsExplorer && viewItem == project",
+          "group": "inline@2"
+        },
+        {
+          "command": "antigravity.removeFromProject",
+          "when": "view == antigravity.projectsExplorer && viewItem == conversation",
+          "group": "project@1"
+        },
+        {
+          "command": "antigravity.openConversation",
+          "when": "view == antigravity.projectsExplorer && viewItem == conversation",
+          "group": "inline@1"
+        },
+        {
+          "command": "antigravity.renameConversation",
+          "when": "view == antigravity.projectsExplorer && viewItem == conversation",
+          "group": "inline@2"
+        },
+        {
+          "command": "antigravity.moveConversationToProject",
+          "when": "view == antigravity.projectsExplorer && viewItem == conversation",
+          "group": "project@2"
+        },
+        {
+          "command": "antigravity.deleteConversation",
+          "when": "view == antigravity.projectsExplorer && viewItem == conversation",
+          "group": "inline@3"
+        },
+        {
+          "command": "antigravity.openFileInEditor",
+          "when": "view == antigravity.projectsExplorer && (viewItem == file-text || viewItem == file-image)",
+          "group": "inline@1"
+        },
+        {
+          "command": "antigravity.showFileInfo",
+          "when": "view == antigravity.projectsExplorer && (viewItem == file-binary || viewItem == file-unknown)",
+          "group": "inline@1"
+        },
+        {
+          "command": "antigravity.openFilePath",
+          "when": "view == antigravity.projectsExplorer && viewItem =~ /^file-/",
+          "group": "context@1"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Antigravity Conversation Manager",
+      "properties": {
+        "antigravity.storagePath": {
+          "type": "string",
+          "default": "",
+          "description": "Custom path to Antigravity conversation storage"
+        },
+        "antigravity.protoDefinitionPath": {
+          "type": "string",
+          "default": "",
+          "description": "Custom path to .proto definition file for parsing Antigravity conversations"
+        },
+        "antigravity.hotThresholdHours": {
+          "type": "number",
+          "default": 1,
+          "description": "Hours threshold for 'Hot' status (currently active)"
+        },
+        "antigravity.usuallyThresholdDays": {
+          "type": "number",
+          "default": 7,
+          "description": "Days threshold for 'Usually' status (recently used)"
+        },
+        "antigravity.quickTimeMaxTurns": {
+          "type": "number",
+          "default": 3,
+          "description": "Maximum turns to classify as 'QuickTime' conversation"
+        },
+        "antigravity.autoRefreshInterval": {
+          "type": "number",
+          "default": 30,
+          "description": "Auto refresh interval in seconds (0 to disable)"
+        },
+        "antigravity.showTokenCount": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show token count in conversation list"
+        },
+        "antigravity.confirmBeforeDelete": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show confirmation dialog before deleting conversations"
+        },
+        "antigravity.autoSelectFamilyAttemptTimeout": {
+          "type": "number",
+          "default": 1000,
+          "description": "Timeout in milliseconds for auto-selecting address family (IPv4/IPv6)"
+        }
+      }
+    },
+    "keybindings": [
+      {
+        "command": "antigravity.openDashboard",
+        "key": "ctrl+shift+a",
+        "mac": "cmd+shift+a"
+      },
+      {
+        "command": "antigravity.openConversationDetails",
+        "key": "ctrl+shift+d",
+        "mac": "cmd+shift+d"
+      },
+      {
+        "command": "antigravity.refreshConversations",
+        "key": "ctrl+shift+r",
+        "mac": "cmd+shift+r",
+        "when": "view == antigravity.projectsExplorer"
+      }
+    ],
+    "colors": [
+      {
+        "id": "antigravity.hotBadge",
+        "description": "Badge color for Hot conversations",
+        "defaults": {
+          "dark": "#ff6b6b",
+          "light": "#e74c3c"
+        }
+      },
+      {
+        "id": "antigravity.usuallyBadge",
+        "description": "Badge color for Usually conversations",
+        "defaults": {
+          "dark": "#feca57",
+          "light": "#f39c12"
+        }
+      },
+      {
+        "id": "antigravity.doneBadge",
+        "description": "Badge color for Done conversations",
+        "defaults": {
+          "dark": "#5f6368",
+          "light": "#95a5a6"
+        }
+      },
+      {
+        "id": "antigravity.quickTimeBadge",
+        "description": "Badge color for QuickTime conversations",
+        "defaults": {
+          "dark": "#48dbfb",
+          "light": "#00cec9"
+        }
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/glob": "^8.1.0",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.10.0",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "@vscode/test-electron": "^2.3.8",
+    "@vscode/vsce": "^2.22.0",
+    "eslint": "^8.55.0",
+    "glob": "^10.3.10",
+    "mocha": "^10.2.0",
+    "typescript": "^5.3.2"
+  },
+  "dependencies": {
+    "protobufjs": "^7.2.6",
+    "tiktoken": "^1.0.12"
+  }
+}

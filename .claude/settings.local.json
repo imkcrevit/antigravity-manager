@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run compile:*)",
+      "Bash(node:*)",
+      "Bash(npm install:*)",
+      "Bash(dir /B \"F:\\\\DevProjects\\\\2026\\\\Antigravity\\\\antigravity-manager\")",
+      "Bash(xargs -I {} sh -c 'echo \"\"=== {} ===\"\" && head -30 {}')",
+      "Bash(powershell -Command:*)",
+      "Bash(ls:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File \"C:\\\\Users\\\\xu.lanhui2\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\F--DevProjects-2026-Antigravity-antigravity-manager\\\\c3a9399c-fbef-46cd-8c85-e56f13b19a27\\\\scratchpad\\\\check_data.ps1\")",
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(npm run package:*)",
+      "Bash(xargs cat:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}

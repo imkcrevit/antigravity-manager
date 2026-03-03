@@ -1,0 +1,43 @@
+{
+  "name": "task-summary",
+  "displayName": "📝 Task Summary Helper",
+  "description": "自动化任务总结梳理系统 - 快速创建、编辑和追踪项目任务",
+  "version": "1.0.0",
+  "author": "Antigravity Team",
+  "keywords": ["documentation", "task-tracking", "summary", "project-management"],
+  "commands": [
+    {
+      "id": "task-summary.create",
+      "title": "创建新的任务总结",
+      "description": "快速创建标准格式的任务总结文件"
+    },
+    {
+      "id": "task-summary.update-index",
+      "title": "更新任务索引",
+      "description": "自动更新 TASK_INDEX.md 文件"
+    },
+    {
+      "id": "task-summary.guide",
+      "title": "查看使用指南",
+      "description": "显示任务总结系统的完整使用指南"
+    },
+    {
+      "id": "task-summary.validate",
+      "title": "验证总结格式",
+      "description": "检查任务总结是否符合规范"
+    },
+    {
+      "id": "task-summary.list-tasks",
+      "title": "列出所有任务",
+      "description": "显示所有已记录的任务"
+    }
+  ],
+  "settings": {
+    "documentPath": "documents",
+    "indexFile": "documents/TASK_INDEX.md",
+    "templateFile": "documents/SUMMARY_TEMPLATE.md",
+    "guidePath": "DOCUMENTS_GUIDE.md",
+    "autoTimestamp": true,
+    "defaultTaskIdPrefix": "TASK"
+  }
+}

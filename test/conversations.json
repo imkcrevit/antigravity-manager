@@ -1,0 +1,26 @@
+[
+  {
+    "index": 1,
+    "title": "@comfyui_platform_design_v5.md 按照步骤修改",
+    "uuid": "16c3b074-ef8d-11f0-a168-3c7c3fd78367",
+    "status": "✅",
+    "dataLocations": {
+      "conversations": "✗",
+      "brain": "✗",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    }
+  },
+  {
+    "index": 2,
+    "title": "帮我设计一个在claudecode中的项目描述prompt我希望能够在这个项目中审查所有的confyui的json文件将其转换为api-json文件从而实现调用，并且保证结果的合规性，帮我输出英文的内容，直接输出即可不要创建文件",
+    "uuid": "753b3d1a-ed03-11f0-8dc3-3c7c3fd78367",
+    "status": "✅",
+    "dataLocations": {
+      "conversations": "✗",
+      "brain": "✗",
+      "annotations": "✗",
+      "browser_recordings": "✗"
+    }
+  }
+]
